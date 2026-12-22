@@ -103,7 +103,7 @@ Run Task 2 using the `.yml` feature files generated in Task 1 across each geomet
 │   ├── left08.png              # Reference left camera frame
 │   ├── right08.png             # Stereo right camera frame
 │   └── left10.png              # Sequential left camera frame
-├── output/
+├── fileoutput/                 # Created by the code as an folder for the output                     
 └── README.md
 ```
 
