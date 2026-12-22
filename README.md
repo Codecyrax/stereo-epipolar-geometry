@@ -13,6 +13,12 @@ This project is split into two modular programs:
    * Detects keypoints and computes descriptors using four algorithms: **SURF**, **SIFT**, **ORB**, and **FAST + BRIEF**.
    * Matches descriptors using a FLANN-based matcher with Lowe's ratio test.
    * Exports keypoints, descriptors, and filtered matches to `.yml` files and saves keypoint/match visualizations as `.png` images.
+  <img width="2484" height="375" alt="SIFT-Matches_left08-right08" src="https://github.com/user-attachments/assets/65334b3e-4fd4-4560-b370-d346aa1d61a9" />
+SIFT .
+
+<img width="1242" height="375" alt="ORB-keypoints_left08" src="https://github.com/user-attachments/assets/36f958d0-141b-4729-a5e2-9cd4bbadd2e7" />
+ORB result.
+
 
 2. **Task 2 (`epipolar_geometry.cpp`) — Epipolar Geometry Estimation**:
    * Loads precomputed keypoints/descriptors from Task 1 and camera intrinsic parameters from `cameracal.txt`.
