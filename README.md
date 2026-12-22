@@ -104,9 +104,6 @@ Run Task 2 using the `.yml` feature files generated in Task 1 across each geomet
 │   ├── right08.png             # Stereo right camera frame
 │   └── left10.png              # Sequential left camera frame
 ├── output/
-│   ├── data/                   # Serialized keypoints, descriptors, and matches (.yml)
-│   ├── images/                 # Keypoint and feature match visualizations (.png)
-│   └── epipolar/               # Epipolar line visualizations (.png)
 └── README.md
 ```
 
