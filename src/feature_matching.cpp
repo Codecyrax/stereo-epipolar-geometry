@@ -1,3 +1,7 @@
+/*
+ * Author: Zico (codecyrax)
+ * Created: 2023 @ TUGraz
+ */
 #include <iostream>
 #include "opencv2/core.hpp"
 #ifdef HAVE_OPENCV_XFEATURES2D
